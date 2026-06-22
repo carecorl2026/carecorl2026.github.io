@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Identity / SEO meta (rendered per-version by build.py) -->
+  <meta name="title" content="CARE: Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making">
+  <meta name="description" content="A two-stage cost-aware reinforcement learning method that fine-tunes a small VLM into an efficient System-2 decision policy for long-horizon robot object retrieval.">
+  <meta name="keywords" content="Vision-Language Models, Reinforcement Learning, Long-Horizon Reasoning, Robot Decision Making, Memory, System-2">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CARE: Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making">
+  <meta property="og:description" content="A two-stage cost-aware reinforcement learning method that fine-tunes a small VLM into an efficient System-2 decision policy for long-horizon robot object retrieval.">
+  <meta property="og:url" content="https://care-corl.github.io">
+  
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "CARE",
+  "name": "CARE: Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making",
+  "description": "A two-stage cost-aware reinforcement learning method that fine-tunes a small VLM into an efficient System-2 decision policy for long-horizon robot object retrieval.",
+  "keywords": [
+    "Vision-Language Models",
+    "Reinforcement Learning",
+    "Long-Horizon Reasoning",
+    "Robot Decision Making",
+    "Memory",
+    "System-2"
+  ]
+}
+  </script>
+
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <title>CARE | Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making</title>
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS - load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Deferred JS -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="#">
+      <strong>Project</strong>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start">
+      <a class="navbar-item" href="#overview">
+        <span class="icon"><i class="fas fa-eye"></i></span>
+        <span>CARE</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<main id="main-content">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+
+            <h1 class="title is-0 publication-header has-text-centered" style="font-size: 4rem;">
+              CARE
+            </h1>
+            <h2 class="title is-1 publication-title">Cost-Aware Reinforcement Learning for <br> VLM-based Robot Decision Making</h2>
+
+            <!-- Venue tag hidden for now; re-enable when ready.
+            <p class="publication-venue">CoRL 2026</p>
+            -->
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">Anonymous Author(s)</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <span class="link-block">
+                <a href="static/pdfs/paper.pdf" target="_blank"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="404.html" target="_blank"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="404.html" target="_blank"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              </div>
+            </div>
+
+            <!-- TODO: teaser figure / video (Fig. 1 problem-setup overview) goes here.
+            <div class="project-gif" style="margin-top: 2rem; margin-bottom: 2rem;">
+              <img src="static/images/teaser.png" alt="CARE overview"
+                   style="max-width: 100%; width: 100%; height: auto; border-radius: 8px;"/>
+            </div>
+            -->
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABSTRACT ===================== -->
+  <section class="section hero is-light" id="abstract">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Completing long-horizon robotics tasks in human-shared environments demands not only that a
+              robot succeed at human-instructed goals, but that it succeed efficiently, since a user waiting
+              on the robot cares as much about how long it takes as about whether it succeeds. Recent work
+              shows that pretrained Vision-Language Models (VLMs) can serve as high-level reasoners for
+              selecting low-level skills in such open-ended settings, but two limitations hinder practical
+              use. First, the most capable VLMs are too large to deploy economically on real robot hardware.
+              Second, even large VLMs are not grounded in the robot&rsquo;s embodiment, and so remain unaware of
+              what each skill can do and what it costs to execute. We address both with a cost-aware
+              reinforcement learning method that fine-tunes a small VLM reasoner to succeed more often. We
+              propose <strong>CARE</strong>, which proceeds in two stages: (1) supervised fine-tuning (SFT)
+              distills the reasoning traces of a large VLM into a smaller model, and (2) a cost-aware RL stage
+              rewards successful trials while penalizing total skill execution time. We evaluate on
+              long-horizon household retrieval tasks, where our method raises overall task success of the base
+              model from 7% to 52%, and surpasses a frozen 32B VLM (28%) that is 4&times; larger than our
+              finetuned backbone. We further show that a skill-cost-aware reward improves model generalization.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OVERVIEW VIDEO ===================== -->
+  <section class="hero is-small is-light" id="overview">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3">CARE Overview</h2>
+        <p class="subtitle is-5 has-text-centered" style="margin-top: -0.5rem;">
+          <strong>Unmute the video to hear the narration.</strong>
+        </p>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <div class="publication-video">
+              <video id="overview-video" controls muted autoplay playsinline preload="metadata" width="100%">
+                <source src="static/videos/overview.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TODO (we build these together, section by section):
+         - Method: Stage 1 SFT warm-start, Stage 2 cost-aware GRPO, reward design
+         - Results: Fig. 2 main results, Table 1 commonly-solvable subset
+         - Qualitative video(s)
+       ============================================================ -->
+
+  <!-- ===================== BIBTEX (hidden until citation is available) =====================
+       Re-enable by uncommenting. The @inproceedings{anonymous2026care,
+  title     = {CARE: Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making},
+  author    = {Anonymous Author(s)},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2026}
+} token + config bibtex fields are still wired up.
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@inproceedings{anonymous2026care,
+  title     = {CARE: Cost-Aware Reinforcement Learning for VLM-based Robot Decision Making},
+  author    = {Anonymous Author(s)},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2026}
+}</code></pre>
+    </div>
+  </section>
+  -->
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          
+          <p>
+            This page was built using the
+            <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
+            which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            This website is licensed under a
+            <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
