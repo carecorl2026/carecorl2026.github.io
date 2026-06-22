@@ -192,7 +192,7 @@
       <div class="container">
         <h2 class="title is-3">CARE Overview</h2>
         <p class="subtitle is-5 has-text-centered" style="margin-top: -0.5rem;">
-          <strong>Unmute the video to hear the narration.</strong>
+          (Unmute for narration.)
         </p>
         <div class="columns is-centered has-text-centered">
           <div class="column is-four-fifths">
@@ -208,11 +208,51 @@
     </div>
   </section>
 
+  <!-- ===================== EXAMPLES ===================== -->
+  <section class="hero is-small" id="examples">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3">Examples</h2>
+        <p class="subtitle is-5 has-text-centered" style="margin-top: -0.5rem;">
+          (Unmute for narration.)
+        </p>
+
+        <!-- Single example: a plain video is more reliable than the carousel,
+             which collapses with only one slide. Rounded corners + shadow come
+             from the global `video` CSS rule. -->
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <video controls muted autoplay playsinline preload="metadata" style="width:100%; height:auto;">
+              <source src="static/videos/ex1.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <!-- MULTIPLE EXAMPLES: once you have >= 2 clips, delete the single block
+             above and use this carousel instead (the JS auto-inits #results-carousel:
+             muted autoplay of the active clip, auto-advance, arrows + dots).
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-video1">
+            <video controls muted playsinline preload="metadata" height="100%">
+              <source src="static/videos/ex1.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-video2">
+            <video controls muted playsinline preload="metadata" height="100%">
+              <source src="static/videos/ex2.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
   <!-- ============================================================
        TODO (we build these together, section by section):
          - Method: Stage 1 SFT warm-start, Stage 2 cost-aware GRPO, reward design
          - Results: Fig. 2 main results, Table 1 commonly-solvable subset
-         - Qualitative video(s)
        ============================================================ -->
 
   <!-- ===================== BIBTEX (hidden until citation is available) =====================
